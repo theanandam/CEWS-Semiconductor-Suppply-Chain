@@ -1,0 +1,40 @@
+# Data files — not tracked (UN Comtrade terms of use)
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated figures (reproducible from notebook)
+outputs/figures/*.png
+outputs/figures/*.jpg
+outputs/figures/*.pdf
+
+# Credentials / local config
+.env
+*.key

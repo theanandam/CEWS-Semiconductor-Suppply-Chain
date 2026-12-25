@@ -1,0 +1,113 @@
+year,hs6,description,import_value_usd,hhi,china_share,suppliers_1pct,top1,top1_share,top2,top2_share
+2018,280461,"Silicon, 99.99% pure or better",721755,0.6521,0.0449,5,Singapore,0.801,Hong Kong,0.064
+2018,280469,"Silicon, lower purity",131999010,0.6614,0.8042,5,China,0.804,Hong Kong,0.118
+2018,280530,Rare-earth metals,4138986,0.8462,0.9177,3,China,0.918,USA,0.062
+2018,284690,Rare-earth compounds (excl. cerium),9524207,0.1966,0.0913,8,Japan,0.318,Russia,0.244
+2018,811292,"Gallium, germanium, indium etc., unwrought",3764,0.2407,0,5,UK,0.302,Austria,0.258
+2018,283691,Lithium carbonate,14622294,0.2257,0.0966,9,USA,0.344,Chile,0.276
+2018,381800,Wafers (doped silicon etc.),142255609,0.7626,0.871,5,China,0.871,Taiwan*,0.053
+2018,370790,"Photographic chemicals, incl. photoresist",29401204,0.2149,0.3982,10,China,0.398,Japan,0.163
+2018,280429,"Rare gases, incl. helium",29890790,0.793,0.0021,5,Qatar,0.889,USA,0.032
+2018,281111,Hydrogen fluoride,505793,0.402,0.5756,5,China,0.576,Germany,0.247
+2018,282560,Germanium oxides and zirconium dioxide,22267082,0.2574,0.4185,9,China,0.419,USA,0.228
+2018,810320,"Tantalum, unwrought and powder",1316597,0.3072,0.373,5,Austria,0.375,China,0.373
+2018,811100,Manganese metal,118372820,0.8497,0.9208,4,China,0.921,France,0.037
+2018,282200,Cobalt oxides,8275656,0.2947,0.0566,6,Belgium,0.427,Finland,0.293
+2018,848620,Machines for making chips and cells,20720960,0.2245,0.3674,10,China,0.367,Germany,0.239
+2018,848640,"Machines for assembly, masks and handling",24611228,0.4972,0.688,6,China,0.688,Italy,0.100
+2019,280461,"Silicon, 99.99% pure or better",352826,0.4679,0.4087,3,Singapore,0.548,China,0.409
+2019,280469,"Silicon, lower purity",88668058,0.6351,0.7895,5,China,0.790,Hong Kong,0.101
+2019,280530,Rare-earth metals,2791986,0.8691,0.9308,3,China,0.931,Hong Kong,0.051
+2019,284690,Rare-earth compounds (excl. cerium),10459462,0.254,0.0804,7,Japan,0.393,Russia,0.278
+2019,811292,"Gallium, germanium, indium etc., unwrought",10601,0.7937,0,4,France,0.888,UK,0.063
+2019,283691,Lithium carbonate,12713276,0.1966,0.0961,10,USA,0.333,Belgium,0.216
+2019,381800,Wafers (doped silicon etc.),141978542,0.8634,0.9287,4,China,0.929,USA,0.018
+2019,370790,"Photographic chemicals, incl. photoresist",29953185,0.2325,0.4264,10,China,0.426,Japan,0.137
+2019,280429,"Rare gases, incl. helium",32781332,0.805,0.0008,4,Qatar,0.895,Singapore,0.053
+2019,281111,Hydrogen fluoride,1080660,0.5725,0.7269,3,China,0.727,Taiwan*,0.201
+2019,282560,Germanium oxides and zirconium dioxide,18389445,0.2525,0.4258,7,China,0.426,USA,0.173
+2019,810320,"Tantalum, unwrought and powder",1139737,0.2644,0.3044,5,Austria,0.347,China,0.304
+2019,811100,Manganese metal,87939986,0.8094,0.8976,4,China,0.898,France,0.054
+2019,282200,Cobalt oxides,7248830,0.3085,0.1064,8,Belgium,0.484,Finland,0.230
+2019,848620,Machines for making chips and cells,17534694,0.2142,0.3777,9,China,0.378,France,0.185
+2019,848640,"Machines for assembly, masks and handling",10787354,0.446,0.6444,8,China,0.644,Italy,0.148
+2020,280461,"Silicon, 99.99% pure or better",969979,0.4938,0.1658,5,Hong Kong,0.675,China,0.166
+2020,280469,"Silicon, lower purity",93810036,0.5489,0.7306,5,China,0.731,Hong Kong,0.077
+2020,280530,Rare-earth metals,2130457,0.775,0.8772,3,China,0.877,USA,0.055
+2020,284690,Rare-earth compounds (excl. cerium),6697700,0.2247,0.1238,7,Japan,0.385,Russia,0.169
+2020,811292,"Gallium, germanium, indium etc., unwrought",470,0.5069,0,2,USA,0.559,UK,0.441
+2020,283691,Lithium carbonate,8091123,0.2068,0.0393,9,USA,0.372,Belgium,0.187
+2020,381800,Wafers (doped silicon etc.),90079454,0.9247,0.9615,1,China,0.962,USA,0.009
+2020,370790,"Photographic chemicals, incl. photoresist",17178123,0.2111,0.4036,10,China,0.404,Japan,0.134
+2020,280429,"Rare gases, incl. helium",39163999,0.7838,0.0018,4,Qatar,0.883,Singapore,0.059
+2020,281111,Hydrogen fluoride,2711183,0.3521,0.5138,4,China,0.514,Germany,0.215
+2020,282560,Germanium oxides and zirconium dioxide,19176629,0.276,0.4505,8,China,0.450,Japan,0.226
+2020,810320,"Tantalum, unwrought and powder",511691,0.4492,0.2097,4,Austria,0.624,China,0.210
+2020,811100,Manganese metal,63770544,0.8859,0.9407,4,China,0.941,France,0.024
+2020,282200,Cobalt oxides,5967860,0.3085,0.2958,6,Belgium,0.415,China,0.296
+2020,848620,Machines for making chips and cells,32835845,0.2795,0.452,6,China,0.452,Germany,0.228
+2020,848640,"Machines for assembly, masks and handling",9241790,0.3666,0.5343,7,China,0.534,Italy,0.263
+2021,280461,"Silicon, 99.99% pure or better",109870,0.8044,0,4,Germany,0.894,USA,0.069
+2021,280469,"Silicon, lower purity",200570719,0.4322,0.6402,8,China,0.640,Malaysia,0.121
+2021,280530,Rare-earth metals,4206261,0.7838,0.8822,3,China,0.882,Japan,0.054
+2021,284690,Rare-earth compounds (excl. cerium),10064632,0.2498,0.1347,7,Japan,0.428,Germany,0.171
+2021,811292,"Gallium, germanium, indium etc., unwrought",19926,0.9512,0.975,2,China,0.975,USA,0.022
+2021,283691,Lithium carbonate,8847222,0.1937,0.0518,12,USA,0.312,Belgium,0.277
+2021,381800,Wafers (doped silicon etc.),140251084,0.9534,0.9764,1,China,0.976,Hong Kong,0.006
+2021,370790,"Photographic chemicals, incl. photoresist",20247925,0.1425,0.2095,13,Japan,0.232,China,0.210
+2021,280429,"Rare gases, incl. helium",47391013,0.682,0.0027,4,Qatar,0.818,Singapore,0.107
+2021,281111,Hydrogen fluoride,867192,0.4472,0.1288,5,Taiwan*,0.639,Sri Lanka,0.137
+2021,282560,Germanium oxides and zirconium dioxide,26402686,0.2112,0.3404,8,China,0.340,Japan,0.233
+2021,810320,"Tantalum, unwrought and powder",113858,0.4943,0.4948,2,UK,0.499,China,0.495
+2021,811100,Manganese metal,119789996,0.8764,0.9357,3,China,0.936,Hong Kong,0.022
+2021,282200,Cobalt oxides,8327787,0.5191,0.0838,7,Belgium,0.702,Finland,0.135
+2021,848620,Machines for making chips and cells,30630816,0.2517,0.4648,12,China,0.465,Netherlands,0.107
+2021,848640,"Machines for assembly, masks and handling",63730912,0.8739,0.9342,3,China,0.934,Italy,0.027
+2022,280461,"Silicon, 99.99% pure or better",183989,0.9442,0,1,USA,0.972,Germany,0.009
+2022,280469,"Silicon, lower purity",244391835,0.4194,0.6183,6,China,0.618,Malaysia,0.160
+2022,280530,Rare-earth metals,3348790,0.679,0.8147,4,China,0.815,Japan,0.115
+2022,284690,Rare-earth compounds (excl. cerium),6414444,0.292,0.2438,8,Japan,0.462,China,0.244
+2022,811292,"Gallium, germanium, indium etc., unwrought",452408,0.4532,0,3,Russia,0.610,Mexico,0.245
+2022,283691,Lithium carbonate,17205249,0.4137,0.002,7,Belgium,0.614,USA,0.159
+2022,381800,Wafers (doped silicon etc.),181861666,0.9659,0.9828,1,China,0.983,USA,0.005
+2022,370790,"Photographic chemicals, incl. photoresist",26115107,0.1292,0.221,11,China,0.221,Japan,0.178
+2022,280429,"Rare gases, incl. helium",52729240,0.54,0.0006,6,Qatar,0.716,Singapore,0.152
+2022,281111,Hydrogen fluoride,4192542,0.4667,0.5751,3,China,0.575,Taiwan*,0.366
+2022,282560,Germanium oxides and zirconium dioxide,33987519,0.2284,0.3098,7,China,0.310,Japan,0.308
+2022,810320,"Tantalum, unwrought and powder",221416,0.7133,0.8266,2,China,0.827,USA,0.173
+2022,811100,Manganese metal,180703081,0.8539,0.923,3,China,0.923,Indonesia,0.033
+2022,282200,Cobalt oxides,17340118,0.3189,0.0795,7,Belgium,0.438,South Africa,0.339
+2022,848620,Machines for making chips and cells,174657503,0.596,0.7546,4,China,0.755,Germany,0.156
+2022,848640,"Machines for assembly, masks and handling",99144132,0.8071,0.8962,4,China,0.896,Italy,0.056
+2023,280461,"Silicon, 99.99% pure or better",8685557,0.8995,0.947,2,China,0.947,Malaysia,0.051
+2023,280469,"Silicon, lower purity",194438736,0.6366,0.7814,4,China,0.781,Malaysia,0.157
+2023,280530,Rare-earth metals,4902683,0.9776,0.9887,2,China,0.989,USA,0.010
+2023,284690,Rare-earth compounds (excl. cerium),5071591,0.3085,0.4828,7,China,0.483,Japan,0.232
+2023,811292,"Gallium, germanium, indium etc., unwrought",67,0.5806,0,2,Singapore,0.701,USA,0.299
+2023,283691,Lithium carbonate,30558210,0.1704,0.1153,10,Chile,0.251,USA,0.244
+2023,381800,Wafers (doped silicon etc.),332622335,0.9738,0.9868,1,China,0.987,USA,0.004
+2023,370790,"Photographic chemicals, incl. photoresist",25349333,0.1627,0.21,10,Japan,0.260,China,0.210
+2023,280429,"Rare gases, incl. helium",73294852,0.8538,0.0116,4,Qatar,0.923,UAE,0.027
+2023,281111,Hydrogen fluoride,10346890,0.8124,0.8985,3,China,0.899,UAE,0.058
+2023,282560,Germanium oxides and zirconium dioxide,35918303,0.2479,0.3373,6,China,0.337,Japan,0.289
+2023,810320,"Tantalum, unwrought and powder",338427,0.7089,0.1617,3,Estonia,0.826,China,0.162
+2023,811100,Manganese metal,104638864,0.7781,0.8769,3,China,0.877,Indonesia,0.094
+2023,282200,Cobalt oxides,11451719,0.447,0.1587,5,Finland,0.626,Belgium,0.173
+2023,848620,Machines for making chips and cells,788735836,0.3499,0.5401,6,China,0.540,Germany,0.200
+2023,848640,"Machines for assembly, masks and handling",228063413,0.7718,0.8767,5,China,0.877,USA,0.042
+2024,280461,"Silicon, 99.99% pure or better",31096,0.4803,0,4,France,0.651,Taiwan*,0.219
+2024,280469,"Silicon, lower purity",185161442,0.8166,0.9015,3,China,0.901,Malaysia,0.061
+2024,280530,Rare-earth metals,4935830,0.6064,0.7313,2,China,0.731,USA,0.268
+2024,284690,Rare-earth compounds (excl. cerium),5616104,0.2544,0.3671,7,China,0.367,Japan,0.266
+2024,811292,"Gallium, germanium, indium etc., unwrought",70889,0.7314,0.8464,3,China,0.846,Hong Kong,0.119
+2024,283691,Lithium carbonate,10977020,0.3166,0.2257,5,USA,0.406,Chile,0.316
+2024,381800,Wafers (doped silicon etc.),189815051,0.9502,0.9747,1,China,0.975,Singapore,0.009
+2024,370790,"Photographic chemicals, incl. photoresist",23377927,0.1697,0.2201,10,Japan,0.259,China,0.220
+2024,280429,"Rare gases, incl. helium",58246088,0.5406,0.0193,7,Qatar,0.702,Russia,0.217
+2024,281111,Hydrogen fluoride,8132824,0.2233,0.0379,6,Taiwan*,0.339,Thailand,0.205
+2024,282560,Germanium oxides and zirconium dioxide,36341086,0.2646,0.3923,6,China,0.392,Japan,0.261
+2024,810320,"Tantalum, unwrought and powder",104453,0.936,0.9669,2,China,0.967,USA,0.033
+2024,811100,Manganese metal,109204908,0.8901,0.9428,3,China,0.943,France,0.030
+2024,282200,Cobalt oxides,8855791,0.5026,0.1722,4,Finland,0.680,China,0.172
+2024,848620,Machines for making chips and cells,680061531,0.6024,0.7601,6,China,0.760,Germany,0.152
+2024,848640,"Machines for assembly, masks and handling",297898359,0.8738,0.9344,4,China,0.934,Malaysia,0.013

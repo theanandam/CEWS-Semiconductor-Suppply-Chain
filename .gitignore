@@ -1,0 +1,31 @@
+# Raw UN Comtrade downloads: see Data/README.md for how to get them
+Data/India_imports.csv
+Data/Machinery.csv
+Data/Top_20_importers.csv
+
+# Private notes, course files and old versions
+CEWS_Project_Story.md
+HHI_and_CEWS_Calculation_Guide.md
+_originals_dec2026/
+*.pptx
+*.docx
+*.pdf
+
+# Python and OS
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Superseded by CEWS_Analysis.ipynb and the five new exhibits
+CEWS_Code_File_corrected.ipynb
+figures/exhibit_[1-6].png
+figures/exhibit_1_vulnerability_matrix.png
+figures/exhibit_2_china_dependence.png
+figures/exhibit_3_hhi_trajectory.png
+figures/exhibit_4_persistence_and_drivers.png
+figures/exhibit_5_early_warning_ranking.png
+figures/exhibit_6_strategic_roadmap.png

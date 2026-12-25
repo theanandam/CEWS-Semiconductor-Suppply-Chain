@@ -1,0 +1,113 @@
+cmdCode,refYear,value_usd,hhi,china_share,suppliers,top,top_share,input,dependence,chokepoint
+2504,2018,30404835.532,0.4964,0.6882,6.0,China,0.6882,Graphite,0.6,True
+2504,2019,29825042.257,0.3162,0.5037,6.0,China,0.5037,Graphite,0.6,False
+2504,2020,22776072.138,0.3107,0.4759,8.0,China,0.4759,Graphite,0.6,False
+2504,2021,31713488.514,0.3154,0.387,8.0,Madagascar,0.3969,Graphite,0.6,False
+2504,2022,40468078.183,0.284,0.3534,6.0,China,0.3534,Graphite,0.6,False
+2504,2023,34903036.412,0.3199,0.435,7.0,China,0.435,Graphite,0.6,False
+2504,2024,43169965.902,0.2489,0.1038,11.0,Madagascar,0.4378,Graphite,0.6,False
+2602,2018,744386917.17,0.2878,0.0001,12.0,South Africa,0.5052,Manganese ore,0.5,False
+2602,2019,632799704.173,0.2538,0.0011,11.0,South Africa,0.4566,Manganese ore,0.5,False
+2602,2020,641012143.902,0.2475,0.002,9.0,South Africa,0.3834,Manganese ore,0.5,False
+2602,2021,1143068166.269,0.2333,0.0019,9.0,South Africa,0.3965,Manganese ore,0.5,False
+2602,2022,1180266603.915,0.2264,0.0002,8.0,South Africa,0.3787,Manganese ore,0.5,False
+2602,2023,951420200.225,0.4473,0.0,4.0,South Africa,0.573,Manganese ore,0.5,True
+2602,2024,1105598955.32,0.4539,0.0001,4.0,South Africa,0.5599,Manganese ore,0.5,True
+2610,2018,44282012.115,0.7204,0.0002,4.0,South Africa,0.8435,Chromium ore,0.025,False
+2610,2019,32932779.179,0.6756,0.0004,4.0,South Africa,0.8135,Chromium ore,0.025,False
+2610,2020,27938711.345,0.5599,0.0001,6.0,South Africa,0.7343,Chromium ore,0.025,False
+2610,2021,55458831.461,0.5432,0.0,7.0,South Africa,0.7191,Chromium ore,0.025,False
+2610,2022,43603380.922,0.6746,0.0052,3.0,South Africa,0.8057,Chromium ore,0.025,False
+2610,2023,39503121.974,0.8577,0.0122,3.0,South Africa,0.9251,Chromium ore,0.025,False
+2610,2024,80410917.233,0.825,0.0321,3.0,South Africa,0.9063,Chromium ore,0.025,False
+2615,2018,132543711.36,0.2512,0.0068,8.0,Australia,0.4264,Zr/Nb/Ta/V ores,0.8,False
+2615,2019,96500147.793,0.1941,0.0037,8.0,Australia,0.3078,Zr/Nb/Ta/V ores,0.8,False
+2615,2020,79236720.5,0.2048,0.001,9.0,Australia,0.3323,Zr/Nb/Ta/V ores,0.8,False
+2615,2021,155781907.327,0.297,0.006,10.0,Australia,0.4915,Zr/Nb/Ta/V ores,0.8,False
+2615,2022,190446308.854,0.204,0.0122,10.0,Australia,0.2993,Zr/Nb/Ta/V ores,0.8,False
+2615,2023,167486564.136,0.2602,0.0055,8.0,Indonesia,0.3496,Zr/Nb/Ta/V ores,0.8,False
+2615,2024,179837728.911,0.1977,0.0013,7.0,Australia,0.2746,Zr/Nb/Ta/V ores,0.8,False
+2804,2018,285141299.254,0.2343,0.3781,10.0,China,0.3781,Silicon and gases,0.005,False
+2804,2019,240129228.071,0.196,0.2978,8.0,China,0.2978,Silicon and gases,0.005,False
+2804,2020,240242469.132,0.2026,0.2897,11.0,Viet Nam,0.2941,Silicon and gases,0.005,False
+2804,2021,426675258.913,0.2112,0.3049,11.0,Viet Nam,0.3181,Silicon and gases,0.005,False
+2804,2022,609005376.119,0.2344,0.2514,10.0,Viet Nam,0.3956,Silicon and gases,0.005,False
+2804,2023,488354562.382,0.2121,0.335,7.0,China,0.335,Silicon and gases,0.005,False
+2804,2024,439333658.182,0.2473,0.3974,7.0,China,0.3974,Silicon and gases,0.005,False
+2805,2018,72794062.149,0.5216,0.7153,9.0,China,0.7153,Rare earths and alkali metals,1.0,True
+2805,2019,61900949.174,0.604,0.7731,8.0,China,0.7731,Rare earths and alkali metals,1.0,True
+2805,2020,58304683.884,0.5657,0.744,6.0,China,0.744,Rare earths and alkali metals,1.0,True
+2805,2021,87881662.959,0.6288,0.7856,5.0,China,0.7856,Rare earths and alkali metals,1.0,True
+2805,2022,103303350.91,0.6559,0.8057,7.0,China,0.8057,Rare earths and alkali metals,1.0,True
+2805,2023,89724951.428,0.6845,0.8228,6.0,China,0.8228,Rare earths and alkali metals,1.0,True
+2805,2024,68008360.362,0.5712,0.7472,7.0,China,0.7472,Rare earths and alkali metals,1.0,True
+2822,2018,8275656.172,0.2947,0.0566,6.0,Belgium,0.4267,Cobalt oxides,1.0,False
+2822,2019,7248829.689,0.3085,0.1064,8.0,Belgium,0.4845,Cobalt oxides,1.0,False
+2822,2020,5967860.225,0.3085,0.2958,6.0,Belgium,0.4149,Cobalt oxides,1.0,False
+2822,2021,8327787.489,0.5191,0.0838,7.0,Belgium,0.7017,Cobalt oxides,1.0,True
+2822,2022,17340117.57,0.3189,0.0795,7.0,Belgium,0.438,Cobalt oxides,1.0,False
+2822,2023,11451718.959,0.447,0.1587,5.0,Finland,0.6257,Cobalt oxides,1.0,True
+2822,2024,8855791.326,0.5026,0.1722,4.0,Finland,0.6801,Cobalt oxides,1.0,True
+2825,2018,248546900.151,0.1278,0.2997,16.0,China,0.2997,Other metal oxides,1.0,False
+2825,2019,237058237.372,0.1308,0.3035,16.0,China,0.3035,Other metal oxides,1.0,False
+2825,2020,167255028.178,0.1133,0.2477,17.0,China,0.2477,Other metal oxides,1.0,False
+2825,2021,287111948.517,0.0999,0.2403,16.0,China,0.2403,Other metal oxides,1.0,False
+2825,2022,424718804.968,0.1165,0.2704,17.0,China,0.2704,Other metal oxides,1.0,False
+2825,2023,327464545.515,0.1334,0.2988,14.0,China,0.2988,Other metal oxides,1.0,False
+2825,2024,310345154.196,0.157,0.3574,18.0,China,0.3574,Other metal oxides,1.0,False
+2836,2018,418483978.661,0.0764,0.0992,17.0,Malaysia,0.136,"Carbonates, incl. lithium",1.0,False
+2836,2019,441658847.659,0.0937,0.0836,15.0,USA,0.1686,"Carbonates, incl. lithium",1.0,False
+2836,2020,310711229.69,0.0772,0.0805,15.0,USA,0.1649,"Carbonates, incl. lithium",1.0,False
+2836,2021,364202280.301,0.0761,0.0826,16.0,Malaysia,0.1497,"Carbonates, incl. lithium",1.0,False
+2836,2022,498395625.303,0.0741,0.1319,18.0,China,0.1319,"Carbonates, incl. lithium",1.0,False
+2836,2023,520647138.766,0.0925,0.1285,17.0,USA,0.1664,"Carbonates, incl. lithium",1.0,False
+2836,2024,379395478.395,0.1008,0.127,15.0,Türkiye,0.2098,"Carbonates, incl. lithium",1.0,False
+7502,2018,519434014.704,0.0856,0.0388,18.0,Norway,0.166,Nickel,1.0,False
+7502,2019,453683097.638,0.0936,0.0911,14.0,Norway,0.1887,Nickel,1.0,False
+7502,2020,418824122.889,0.0871,0.0727,18.0,Norway,0.1825,Nickel,1.0,False
+7502,2021,703111275.113,0.0901,0.018,15.0,Norway,0.1685,Nickel,1.0,False
+7502,2022,797223642.724,0.1082,0.0712,13.0,Netherlands,0.2002,Nickel,1.0,False
+7502,2023,754442456.109,0.1305,0.0713,13.0,Norway,0.2013,Nickel,1.0,False
+7502,2024,603357855.614,0.1406,0.0547,11.0,Norway,0.1891,Nickel,1.0,False
+7503,2018,12870810.588,0.1115,0.0,14.0,Bangladesh,0.1995,Nickel scrap,1.0,False
+7503,2019,25332479.545,0.103,0.0,15.0,United Arab Emirates,0.1976,Nickel scrap,1.0,False
+7503,2020,26074948.145,0.1018,0.0,18.0,USA,0.1852,Nickel scrap,1.0,False
+7503,2021,25037064.505,0.1434,0.0,17.0,Saudi Arabia,0.292,Nickel scrap,1.0,False
+7503,2022,31566508.683,0.2383,0.0,14.0,Saudi Arabia,0.4215,Nickel scrap,1.0,False
+7503,2023,45752382.399,0.1655,0.0,17.0,Saudi Arabia,0.3518,Nickel scrap,1.0,False
+7503,2024,43065953.91,0.1261,0.0,20.0,Saudi Arabia,0.2621,Nickel scrap,1.0,False
+8103,2018,1714197.897,0.2744,0.4049,7.0,China,0.4049,Tantalum,1.0,False
+8103,2019,1520019.174,0.2513,0.3741,7.0,China,0.3741,Tantalum,1.0,False
+8103,2020,1211560.045,0.2361,0.1621,7.0,Austria,0.3888,Tantalum,1.0,False
+8103,2021,1086624.236,0.3197,0.4396,6.0,China,0.4396,Tantalum,1.0,False
+8103,2022,2092623.505,0.3085,0.3752,7.0,Austria,0.3948,Tantalum,1.0,False
+8103,2023,2241166.2,0.2074,0.3489,7.0,China,0.3489,Tantalum,1.0,False
+8103,2024,2370297.17,0.4771,0.6695,5.0,China,0.6695,Tantalum,1.0,True
+8105,2018,68769098.867,0.0911,0.174,18.0,China,0.174,Cobalt intermediates,1.0,False
+8105,2019,63934549.731,0.131,0.1653,12.0,Netherlands,0.2445,Cobalt intermediates,1.0,False
+8105,2020,37227135.131,0.1178,0.1252,12.0,USA,0.1837,Cobalt intermediates,1.0,False
+8105,2021,69579729.655,0.1031,0.0643,13.0,USA,0.1758,Cobalt intermediates,1.0,False
+8105,2022,96077968.293,0.1106,0.1607,16.0,United Kingdom,0.1983,Cobalt intermediates,1.0,False
+8105,2023,106009951.281,0.1629,0.2327,11.0,China,0.2327,Cobalt intermediates,1.0,False
+8105,2024,82895138.142,0.16,0.2505,11.0,China,0.2505,Cobalt intermediates,1.0,False
+8111,2018,118372820.329,0.8497,0.9208,4.0,China,0.9208,Manganese metal,0.5,True
+8111,2019,87939985.859,0.8094,0.8976,4.0,China,0.8976,Manganese metal,0.5,True
+8111,2020,63770544.319,0.8859,0.9407,4.0,China,0.9407,Manganese metal,0.5,True
+8111,2021,119788811.314,0.8764,0.9357,3.0,China,0.9357,Manganese metal,0.5,True
+8111,2022,180703081.361,0.8539,0.923,3.0,China,0.923,Manganese metal,0.5,True
+8111,2023,104638863.933,0.7781,0.8769,3.0,China,0.8769,Manganese metal,0.5,True
+8111,2024,109204907.732,0.8901,0.9428,3.0,China,0.9428,Manganese metal,0.5,True
+8112,2018,34807620.699,0.2875,0.1748,6.0,South Africa,0.4539,"Gallium, germanium and others",1.0,False
+8112,2019,21400205.3,0.1531,0.1085,13.0,Russian Federation,0.2896,"Gallium, germanium and others",1.0,False
+8112,2020,17857190.996,0.1837,0.0708,8.0,Russian Federation,0.3133,"Gallium, germanium and others",1.0,False
+8112,2021,22571385.563,0.1861,0.3192,11.0,China,0.3192,"Gallium, germanium and others",1.0,False
+8112,2022,66606995.894,0.1688,0.3622,19.0,China,0.3622,"Gallium, germanium and others",1.0,False
+8112,2023,77420513.234,0.1545,0.3038,16.0,China,0.3038,"Gallium, germanium and others",1.0,False
+8112,2024,73134241.629,0.155,0.2846,16.0,China,0.2846,"Gallium, germanium and others",1.0,False
+8486,2018,57392740.442,0.2631,0.4656,12.0,China,0.4656,Chip and solar machinery,1.0,False
+8486,2019,61957719.703,0.3063,0.5149,10.0,China,0.5149,Chip and solar machinery,1.0,False
+8486,2020,58081196.833,0.2164,0.4021,9.0,China,0.4021,Chip and solar machinery,1.0,False
+8486,2021,115274572.618,0.5088,0.7074,11.0,China,0.7074,Chip and solar machinery,1.0,True
+8486,2022,327205548.961,0.6415,0.7944,6.0,China,0.7944,Chip and solar machinery,1.0,True
+8486,2023,1095705632.871,0.4199,0.6198,6.0,China,0.6198,Chip and solar machinery,1.0,True
+8486,2024,1025577412.796,0.6485,0.7974,6.0,China,0.7974,Chip and solar machinery,1.0,True

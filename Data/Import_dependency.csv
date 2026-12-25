@@ -1,0 +1,16 @@
+Sl_No,Critical_Mineral,Import_Dependency_%_2020,Major_Import_Sources_2020,HS_Chapter,Practical_HS_Code(s),What_It_Covers (Practical Scope)
+1,Lithium,100,Chile; Russia; China; Ireland; Belgium,HS 28,2836; 2825; 2805,"Lithium carbonate, oxides & lithium metal (battery & processing inputs)"
+2,Cobalt,100,China; Belgium; Netherlands; United States; Japan,HS 28 / 81,2822; 8105,Cobalt oxides and unwrought cobalt metal
+3,Nickel,100,Sweden; China; Indonesia; Japan; Philippines,HS 75,7502; 7503,Unwrought nickel and nickel powders
+4,Vanadium,100,Kuwait; Germany; South Africa; Brazil; Thailand,HS 28,2825,Vanadium oxides (industrial & alloy inputs)
+5,Niobium,100,Brazil; Australia; Canada; South Africa; Indonesia,HS 81,8112,"Niobium metal, powders & intermediate forms"
+6,Germanium,100,China; South Africa; Australia; France; United States,HS 28 / 81,8112; 2825,Germanium metal and germanium oxides (semiconductor-grade inputs)
+7,Rhenium,100,Russia; United Kingdom; Netherlands; South Africa; China,HS 81,8112,Rhenium metal and rhenium compounds
+8,Beryllium,100,Russia; United Kingdom; Netherlands; South Africa; China,HS 81,8112,Beryllium metal and beryllium compounds
+9,Tantalum,100,Australia; Indonesia; South Africa; Malaysia; United States,HS 81,8103,Tantalum metal & powders (electronics-grade inputs)
+10,Strontium,100,China; United States; Russia; Estonia; Slovenia,HS 28,2805,Strontium metal & strontium compounds
+11,Zirconium (Zircon),80,Australia; Indonesia; South Africa; Malaysia; United States,HS 26 / 28,2615; 2825,Zircon ores and zirconium oxides (ceramics & semiconductor processing)
+12,Graphite (Natural),60,China; Madagascar; Mozambique; Vietnam; Tanzania,HS 25,2504,Natural graphite (battery anodes & refractory uses)
+13,Manganese,50,South Africa; Gabon; Australia; Brazil; China,HS 26 / 81,2602; 8111,Manganese ores and manganese metal
+14,Chromium,2.5,South Africa; Mozambique; Oman; Switzerland; Turkey,HS 26 / 81,2610; 8112,Chromite ores and chromium metal
+15,Silicon,0.5,China; Malaysia; Norway; Bhutan; Netherlands,HS 28,2804,Silicon metal (electronics & solar-grade inputs)

@@ -1,0 +1,4 @@
+rule,accuracy,auc,new_cases_caught
+Always say 'concentrated',0.6699,0.5,7
+Assume no change,0.8738,0.9429,0
+Logistic model,0.8835,0.9446,2

@@ -1,0 +1,17 @@
+cmdCode,input,value_usd,hhi,top,top_share,china_share,suppliers,dependence,chokepoint
+8111,Manganese metal,109204907.732,0.8901,China,0.9428,0.9428,3.0,0.5,True
+2610,Chromium ore,80410917.233,0.825,South Africa,0.9063,0.0321,3.0,0.025,False
+8486,Chip and solar machinery,1025577412.796,0.6485,China,0.7974,0.7974,6.0,1.0,True
+2805,Rare earths and alkali metals,68008360.362,0.5712,China,0.7472,0.7472,7.0,1.0,True
+2822,Cobalt oxides,8855791.326,0.5026,Finland,0.6801,0.1722,4.0,1.0,True
+8103,Tantalum,2370297.17,0.4771,China,0.6695,0.6695,5.0,1.0,True
+2602,Manganese ore,1105598955.32,0.4539,South Africa,0.5599,0.0001,4.0,0.5,True
+2504,Graphite,43169965.902,0.2489,Madagascar,0.4378,0.1038,11.0,0.6,False
+2804,Silicon and gases,439333658.182,0.2473,China,0.3974,0.3974,7.0,0.005,False
+2615,Zr/Nb/Ta/V ores,179837728.911,0.1977,Australia,0.2746,0.0013,7.0,0.8,False
+8105,Cobalt intermediates,82895138.142,0.16,China,0.2505,0.2505,11.0,1.0,False
+2825,Other metal oxides,310345154.196,0.157,China,0.3574,0.3574,18.0,1.0,False
+8112,"Gallium, germanium and others",73134241.629,0.155,China,0.2846,0.2846,16.0,1.0,False
+7502,Nickel,603357855.614,0.1406,Norway,0.1891,0.0547,11.0,1.0,False
+7503,Nickel scrap,43065953.91,0.1261,Saudi Arabia,0.2621,0.0,20.0,1.0,False
+2836,"Carbonates, incl. lithium",379395478.395,0.1008,Türkiye,0.2098,0.127,15.0,1.0,False
